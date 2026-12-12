@@ -5,6 +5,9 @@
 [submodule "ECTSVR"]
 	path = ECTSVR
 	url = https://github.com/cran/ECTSVR
+[submodule "LPAKSVR"]
+	path = LPAKSVR
+	url = https://github.com/cran/LPAKSVR
 [submodule "QuadRoot"]
 	path = QuadRoot
 	url = https://github.com/cran/QuadRoot
